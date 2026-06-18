@@ -28,7 +28,7 @@ This project is a Spring Boot-based User Management System that allows users to 
 # Setup and Run Instructions
 
 ## Prerequisites
-
+* Netbean
 * Java 17
 * Maven
 * MySQL
